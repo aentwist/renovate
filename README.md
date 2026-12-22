@@ -40,7 +40,6 @@ Feel free to combine these with other presets, such as Renovate [default presets
 `github>aentwist/renovate//presets/node`
 
 - [`dedupe`](https://docs.npmjs.com/cli/v8/commands/npm-dedupe) after updating
-- Only use [LTS node releases](https://github.com/nodejs/Release#release-phases)
 - Group jsdom
 
 ### pre-commit/\*
