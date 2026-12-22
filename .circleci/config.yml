@@ -2,8 +2,8 @@ version: 2.1
 
 .platform: &platform
   docker:
-    - image: python:3.12.6-slim-bookworm@sha256:15bad989b293be1dd5eb26a87ecacadaee1559f98e29f02bf6d00c8d86129f39
-  resource_class: small
+    - image: python:3.14.0-trixie@sha256:baca2bbc8373147bb2c2f319eb86ab3e36c18c93860920bcb588c03a0f6cc48e
+  resource_class: arm.medium.gen2
 
 .environment: &environment
   environment:
@@ -20,10 +20,7 @@ jobs:
         restore_cache: &cache-key
           key: renovate-{{ checksum "requirements.txt" }}-{{ checksum ".pre-commit-config.yaml" }}
       - &install-pre-commit
-        run: |
-          apt update
-          apt install -y git
-          pip install -r requirements.txt
+        run: pip install -r requirements.txt
       - run: pre-commit run --hook-stage=manual --files .pre-commit-config.yaml commitlint-all
       - &save-cache
         save_cache:
