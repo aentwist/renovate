@@ -1,10 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "config:best-practices",
-    ":preserveSemverRanges",
-    ":automergeBranch"
-  ],
+  "extends": ["config:best-practices", ":automergeBranch"],
+  "ignorePresets": [":pinDevDependencies"],
 
   "packageRules": [
     {
