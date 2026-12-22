@@ -3,6 +3,6 @@
   "extends": [
     ":enablePreCommit",
     "github>aentwist/renovate//presets/pre-commit/internal/additional-dependencies-custom-manager",
-    "github>aentwist/renovate//presets/pre-commit/internal/npm-unpublish-safe"
+    "github>aentwist/renovate//presets/pre-commit/internal/security-minimum-release-age-npm"
   ]
 }
