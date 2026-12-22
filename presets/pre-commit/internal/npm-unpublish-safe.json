@@ -6,8 +6,8 @@
   "packageRules": [
     {
       "description": "pre-commit hook repos",
-      "matchPackagePatterns": [
-        "pre-commit[/-]mirrors-(?:eslint|prettier|commitlint)"
+      "matchDepNames": [
+        "/pre-commit[/-]mirrors-(?:eslint|prettier|commitlint)/"
       ],
       "minimumReleaseAge": "3 days"
     }

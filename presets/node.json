@@ -13,7 +13,7 @@
 
     {
       "groupName": "jsdom",
-      "matchPackagePatterns": "jsdom"
+      "matchDepNames": ["/jsdom/"]
     }
   ]
 }

@@ -4,7 +4,7 @@
   "packageRules": [
     {
       "groupName": "prettier",
-      "matchPackageNames": ["prettier", "pre-commit/mirrors-prettier"],
+      "matchDepNames": ["prettier", "pre-commit/mirrors-prettier"],
       "automerge": false
     }
   ]
