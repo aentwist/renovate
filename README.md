@@ -25,8 +25,9 @@ Feel free to combine these with other presets, such as Renovate [default presets
 `github>aentwist/renovate//presets/default`
 
 - Extends [`config:best-practices`](https://docs.renovatebot.com/presets-config/#configbest-practices), [`:preserveSemverRanges`](https://docs.renovatebot.com/presets-default/#preservesemverranges), and [`:automergeBranch`](https://docs.renovatebot.com/presets-default/#automergebranch)
-- Require manual action for major updates
-- Automerge minor updates except major version zero
+- Require manual action for breaking updates
+- Automerge non-breaking version updates and digest updates
+- Batch updates on the 1st and 3rd Monday of every month from 12-8am
 
 ### [gitlab/labels](presets/gitlab/labels.json)
 

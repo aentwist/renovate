@@ -8,20 +8,19 @@
 
   "packageRules": [
     {
-      "description": "Require manual approval and review for major updates",
-      "matchUpdateTypes": ["major"],
+      "description": "Require manual approval and review for breaking updates",
+      "matchIsBreaking": true,
       "dependencyDashboardApproval": true
     },
     {
-      "description": "Do not require manual action or review for minor updates",
-      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "description": "Automerge non-breaking version updates",
+      "matchIsBreaking": false,
       "automerge": true
     },
     {
-      "description": "Add an exception for major version zero; see also https://github.com/renovatebot/renovate/issues/24513",
-      "matchCurrentVersion": "/^0\\./",
-      "dependencyDashboardApproval": true,
-      "automerge": false
+      "description": "Automerge digest updates",
+      "matchUpdateTypes": ["digest", "pinDigest"],
+      "automerge": true
     }
   ]
 }
