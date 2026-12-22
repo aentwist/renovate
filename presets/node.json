@@ -5,12 +5,6 @@
 
   "packageRules": [
     {
-      "description": "Only use LTS node releases (even-valued major versions)",
-      "matchPackageNames": ["node", "@types/node"],
-      "allowedVersions": "/^v?\\d*[02468]\\./"
-    },
-
-    {
       "groupName": "jsdom",
       "matchDepNames": ["/jsdom/"]
     }
