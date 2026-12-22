@@ -85,6 +85,12 @@ For more information, see [Custom Manager Support using Regex](https://docs.reno
 
 `github>aentwist/renovate//presets/pre-commit/javascript`
 
+### [typescript](presets/typescript.json)
+
+`github>aentwist/renovate//presets/typescript`
+
+- Handle minor TypeScript releases, which may break type-checking
+
 ## Examples
 
 ### Vue with pre-commit and GitLab labels
