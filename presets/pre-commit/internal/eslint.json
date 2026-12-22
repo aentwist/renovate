@@ -4,7 +4,7 @@
   "packageRules": [
     {
       "groupName": "eslint",
-      "matchPackageNames": ["eslint", "pre-commit/mirrors-eslint"],
+      "matchDepNames": ["eslint", "pre-commit/mirrors-eslint"],
       "automerge": false
     }
   ]
