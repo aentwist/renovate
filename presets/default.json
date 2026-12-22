@@ -1,7 +1,14 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": ["config:best-practices", ":automergeBranch"],
-  "ignorePresets": [":pinDevDependencies"],
+  "ignorePresets": [":pinDevDependencies", ":maintainLockFilesWeekly"],
+
+  "schedule": ["* 0-3 1-7,15-21 * 1"],
+  "lockFileMaintenance": {
+    "enabled": true,
+    "schedule": ["* 4-7 1-7,15-21 * 1"],
+    "automerge": true
+  },
 
   "packageRules": [
     {
@@ -10,11 +17,13 @@
       "dependencyDashboardApproval": true
     },
     {
+      "groupName": "Non-breaking dependencies",
       "description": "Automerge non-breaking version updates",
       "matchIsBreaking": false,
       "automerge": true
     },
     {
+      "groupName": "Non-breaking dependencies",
       "description": "Automerge digest updates",
       "matchUpdateTypes": ["digest", "pinDigest"],
       "automerge": true
