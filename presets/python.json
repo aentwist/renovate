@@ -1,0 +1,21 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+
+  "description": "See https://github.com/renovatebot/renovate/discussions/49173",
+  "packageRules": [
+    {
+      "description": "Apply minor => breaking to GitHub tags python versions",
+      "matchDatasources": ["github-tags"],
+      "matchDepNames": ["python"],
+      "versioning": "python"
+    },
+    {
+      "description": "Apply breaking settings to Docker python minor versions",
+      "matchDatasources": ["docker"],
+      "matchDepNames": ["python"],
+      "matchUpdateTypes": ["minor"],
+      "dependencyDashboardApproval": true,
+      "automerge": false
+    }
+  ]
+}

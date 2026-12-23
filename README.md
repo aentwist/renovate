@@ -85,6 +85,12 @@ For more information, see [Custom Manager Support using Regex](https://docs.reno
 
 `github>aentwist/renovate//presets/pre-commit/javascript`
 
+### [python](presets/python.json)
+
+`github>aentwist/renovate//presets/python`
+
+- Handle minor python releases from GitHub tags and Docker, which may be breaking
+
 ### [typescript](presets/typescript.json)
 
 `github>aentwist/renovate//presets/typescript`
