@@ -7,7 +7,8 @@
     {
       "description": "pre-commit hook repos",
       "matchDepNames": [
-        "/pre-commit[/-]mirrors-(?:eslint|commitlint)|oxc-project[/]mirrors-oxfmt/"
+        "aentwist/pre-commit-mirrors-commitlint",
+        "/oxc-project[/]mirrors-ox(?:lint|fmt)/"
       ],
       "minimumReleaseAge": "3 days"
     }
