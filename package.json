@@ -9,6 +9,6 @@
     "@commitlint/config-conventional": "21.3.0",
     "commitlint": "21.3.0",
     "npm-run-all2": "^9.0.0",
-    "oxfmt": "0.83.0"
+    "oxfmt": "0.84.0"
   }
 }
