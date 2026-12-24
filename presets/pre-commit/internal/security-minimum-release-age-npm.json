@@ -7,7 +7,7 @@
     {
       "description": "pre-commit hook repos",
       "matchDepNames": [
-        "/pre-commit[/-]mirrors-(?:eslint|prettier|commitlint)/"
+        "/pre-commit[/-]mirrors-(?:eslint|commitlint)|oxc-project[/]mirrors-oxfmt/"
       ],
       "minimumReleaseAge": "3 days"
     }

@@ -3,12 +3,12 @@
   "scripts": {
     "lint": "run-p lint:commits format",
     "lint:commits": "commitlint --from --",
-    "format": "prettier --write ."
+    "format": "oxfmt"
   },
   "devDependencies": {
     "@commitlint/config-conventional": "21.3.0",
     "commitlint": "21.3.0",
     "npm-run-all2": "^9.0.0",
-    "prettier": "3.1.0"
+    "oxfmt": "0.83.0"
   }
 }

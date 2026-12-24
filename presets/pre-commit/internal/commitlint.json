@@ -4,11 +4,7 @@
   "packageRules": [
     {
       "groupName": "commitlint",
-      "matchDepNames": [
-        "commitlint",
-        "@commitlint/*",
-        "aentwist/pre-commit-mirrors-commitlint"
-      ]
+      "matchDepNames": ["commitlint", "@commitlint/*", "aentwist/pre-commit-mirrors-commitlint"]
     }
   ]
 }

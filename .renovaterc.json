@@ -4,7 +4,7 @@
     "github>aentwist/renovate//presets/default",
     "github>aentwist/renovate//presets/python",
     "github>aentwist/renovate//presets/pre-commit/internal/default",
-    "github>aentwist/renovate//presets/pre-commit/internal/prettier",
+    "github>aentwist/renovate//presets/pre-commit/internal/oxfmt",
     "github>aentwist/renovate//presets/pre-commit/internal/commitlint"
   ]
 }

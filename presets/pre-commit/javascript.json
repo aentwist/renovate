@@ -3,7 +3,7 @@
   "extends": [
     "github>aentwist/renovate//presets/pre-commit/internal/default",
     "github>aentwist/renovate//presets/pre-commit/internal/eslint",
-    "github>aentwist/renovate//presets/pre-commit/internal/prettier",
+    "github>aentwist/renovate//presets/pre-commit/internal/oxfmt",
     "github>aentwist/renovate//presets/pre-commit/internal/commitlint"
   ]
 }

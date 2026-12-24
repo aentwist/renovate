@@ -35,7 +35,7 @@ jobs:
       - checkout
       - *restore-cache
       - *install-pre-commit
-      - run: pre-commit run --all-files prettier
+      - run: pre-commit run --all-files oxfmt
       - *save-cache
 
 workflows:
