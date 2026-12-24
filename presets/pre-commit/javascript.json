@@ -1,9 +1,0 @@
-{
-  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    "github>aentwist/renovate//presets/pre-commit/internal/default",
-    "github>aentwist/renovate//presets/pre-commit/internal/commitlint",
-    "github>aentwist/renovate//presets/pre-commit/internal/oxlint",
-    "github>aentwist/renovate//presets/pre-commit/internal/oxfmt"
-  ]
-}

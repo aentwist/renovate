@@ -1,9 +1,18 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["security:minimumReleaseAgeNpm"],
 
   "postUpdateOptions": ["npmDedupe"],
 
   "packageRules": [
+    {
+      "description": "TypeScript minor releases MAY be breaking",
+      "matchDepNames": ["typescript"],
+      "matchUpdateTypes": ["minor"],
+      "dependencyDashboardApproval": true,
+      "automerge": false
+    },
+
     {
       "groupName": "jsdom",
       "matchDepNames": ["/jsdom/"]

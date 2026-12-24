@@ -25,13 +25,14 @@ Feel free to combine these with other presets, such as Renovate [default presets
 `github>aentwist/renovate//presets/default`
 
 - Extends [`config:best-practices`](https://docs.renovatebot.com/presets-config/#configbest-practices) and [`:automergeBranch`](https://docs.renovatebot.com/presets-default/#automergebranch)
+- Ignores presets' opinionated `rangeStrategy` modifications
 - Require manual action for breaking updates
 - Automerge non-breaking version updates and digest updates
 - Batch updates on the 1st and 3rd Monday of every month from 12-8am
 
-### [gitlab/labels](presets/gitlab/labels.json)
+### [gitlab](presets/gitlab.json)
 
-`github>aentwist/renovate//presets/gitlab/labels`
+`github>aentwist/renovate//presets/gitlab`
 
 - Add GitLab-style labels to merge requests and Dependency Dashboard issues
 
@@ -39,63 +40,25 @@ Feel free to combine these with other presets, such as Renovate [default presets
 
 `github>aentwist/renovate//presets/node`
 
+- Enable npm minimum release age security setting
 - [`dedupe`](https://docs.npmjs.com/cli/v8/commands/npm-dedupe) after updating
+- Handle minor TypeScript releases, which may break type-checking
 - Group jsdom
 
-### pre-commit/\*
+### [pre-commit](presets/pre-commit.json)
 
-- Add a custom manager for `additional_dependencies`\*
-- Group pre-commit mirrors / hook repos with their respective packages
-- Wait to update pre-commit hook repos for npm-based packages until they are unpublish-safe
+`github>aentwist/renovate//presets/pre-commit`
 
-<details>
-  <summary>*Custom manager for <code>additional_dependencies</code></summary>
-
-Adding handling for `additional_dependencies` to Renovate [is not trivial](https://github.com/renovatebot/renovate/issues/20780#issuecomment-1984977877). Ideally this will be implemented someday. Until then, a custom manager with a regular expression has been implemented to accomplish the same task. For it to match your `additional_dependencies` you must include a special comment above each one.
-
-`# renovate: KEY=VALUE...`
-
-It **MUST** specify the datasource. For example, `datasource=npm`.
-<br>
-It **MAY** specify the versioning (default: semver). Add a versioning token after the datasource token, delimited by a space. For example, `versioning=pep440`.
-
-Here is a config example,
-
-_.pre-commit-config.yaml_
-
-```yaml
-repos:
-  - repo: https://github.com/aentwist/pre-commit-mirrors-commitlint
-    rev: v19.0.3
-    hooks:
-      - id: commitlint
-        stages: [commit-msg]
-        additional_dependencies:
-          # renovate: datasource=npm
-          - commitlint@19.0.3
-          # renovate: datasource=npm
-          - "@commitlint/config-conventional@19.0.3"
-```
-
-For more information, see [Custom Manager Support using Regex](https://docs.renovatebot.com/modules/manager/regex/#required-fields).
-
-</details>
-
-### [pre-commit/javascript](presets/pre-commit/javascript.json)
-
-`github>aentwist/renovate//presets/pre-commit/javascript`
+- Enable pre-commit
+- Wait to update pre-commit mirrors for "unpublishable" packages until they are unpublish-safe
+- Group pre-commit mirrors with their respective packages
 
 ### [python](presets/python.json)
 
 `github>aentwist/renovate//presets/python`
 
+- Group python
 - Handle minor python releases from GitHub tags and Docker, which may be breaking
-
-### [typescript](presets/typescript.json)
-
-`github>aentwist/renovate//presets/typescript`
-
-- Handle minor TypeScript releases, which may break type-checking
 
 ## Examples
 
@@ -107,8 +70,8 @@ For more information, see [Custom Manager Support using Regex](https://docs.reno
   "extends": [
     "github>aentwist/renovate//presets/default",
     "github>aentwist/renovate//presets/node",
-    "github>aentwist/renovate//presets/pre-commit/javascript",
-    "github>aentwist/renovate//presets/gitlab/labels"
+    "github>aentwist/renovate//presets/pre-commit",
+    "github>aentwist/renovate//presets/gitlab"
   ]
 }
 ```

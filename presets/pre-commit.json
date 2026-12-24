@@ -1,0 +1,28 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": [":enablePreCommit"],
+
+  "packageRules": [
+    {
+      "description": "Extend security minimum release age to pre-commit 'unpublishables'; see https://docs.renovatebot.com/presets-security/",
+      "matchDepNames": [
+        "aentwist/pre-commit-mirrors-commitlint",
+        "/oxc-project[/]mirrors-ox(?:lint|fmt)/"
+      ],
+      "minimumReleaseAge": "3 days"
+    },
+
+    {
+      "groupName": "commitlint",
+      "matchDepNames": ["commitlint", "@commitlint/*", "aentwist/pre-commit-mirrors-commitlint"]
+    },
+    {
+      "groupName": "Oxlint",
+      "matchDepNames": ["oxlint", "oxc-project/mirrors-oxlint"]
+    },
+    {
+      "groupName": "Oxfmt",
+      "matchDepNames": ["oxfmt", "oxc-project/mirrors-oxfmt"]
+    }
+  ]
+}

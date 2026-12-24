@@ -1,7 +1,0 @@
-{
-  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": [
-    ":enablePreCommit",
-    "github>aentwist/renovate//presets/pre-commit/internal/security-minimum-release-age-npm"
-  ]
-}
