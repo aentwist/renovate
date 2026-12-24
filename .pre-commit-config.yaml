@@ -2,7 +2,7 @@ default_install_hook_types: [pre-commit, commit-msg]
 default_stages: [pre-commit]
 repos:
   - repo: https://github.com/oxc-project/mirrors-oxfmt
-    rev: v0.83.0
+    rev: v0.84.0
     hooks:
       - id: oxfmt
         types_or: [text]
